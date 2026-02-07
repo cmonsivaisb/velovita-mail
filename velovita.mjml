@@ -1,0 +1,251 @@
+<mjml>
+  <mj-head>
+    <mj-title>Velovita — Updates & Events</mj-title>
+
+    <!-- PREVIEW TEXT (aparece en inbox, no en el body) -->
+    <mj-preview>Weekly reminders + live trainings • April 22–28</mj-preview>
+
+    <mj-font name="Montserrat"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" />
+
+    <mj-style>
+      @media only screen and (max-width:480px){
+        .stack { display:block !important; width:100% !important; }
+        .stack-pad { padding-top:12px !important; }
+        .img-fluid { width:100% !important; height:auto !important; }
+        .btn a { display:block !important; }
+      }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#F4F4F4" width="600px">
+
+    <!-- Hidden preheader backup (extra safe) -->
+    <mj-raw>
+      <div style="display:none;font-size:1px;color:#f4f4f4;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;">
+        Weekly reminders + business tools + live trainings • April 22–28
+        &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;
+      </div>
+    </mj-raw>
+
+    <!-- HEADER (orange + logo + title + date) -->
+    <mj-section background-color="#DF703D" padding="20px 24px 18px 24px">
+      <mj-column>
+        <mj-image
+          src="https://willowy-mousse-b35ef3.netlify.app/vv-white-RGB.svg"
+          alt="Velovita"
+          width="140px"
+          align="center"
+          padding="0 0 14px 0"
+        />
+        <mj-text font-family="Montserrat, Arial" font-size="30px" font-weight="400"
+          color="#FFFFFF" align="center" line-height="36px" padding="0">
+          This Week's
+        </mj-text>
+        <mj-text font-family="Montserrat, Arial" font-size="34px" font-weight="700"
+          color="#FFFFFF" align="center" line-height="40px" padding="0 0 10px 0">
+          Updates &amp; Events!
+        </mj-text>
+        <mj-text font-family="Montserrat, Arial" font-size="14px" font-weight="600"
+          color="#FFFFFF" align="center" line-height="20px" padding="0">
+          April 22nd to the 28th
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- QUOTE STRIP (Kosta) -->
+    <mj-section background-color="#FFFFFF" padding="16px 24px">
+      <mj-column>
+        <mj-table width="100%">
+          <tr>
+            <td width="72" style="padding-right:12px;">
+              <img
+                src="https://willowy-mousse-b35ef3.netlify.app/kosta.png"
+                width="64" height="64"
+                style="border-radius:999px;border:3px solid #DF703D;display:block;"
+                alt="Kosta Gara"
+              />
+            </td>
+            <td style="font-family:Montserrat,Arial,sans-serif;">
+              <div style="font-size:13px;line-height:20px;color:#3F3F3F;font-style:italic;">
+                “The two most important ingredients necessary to become an elite relationship builder are communication and connection.”
+              </div>
+              <div style="margin-top:6px;font-size:13px;font-weight:700;color:#DF703D;">
+                – Kosta Gara, CEO
+              </div>
+            </td>
+          </tr>
+        </mj-table>
+      </mj-column>
+    </mj-section>
+
+    <!-- REMINDERS -->
+    <mj-section background-color="#FFFFFF" padding="18px 24px 6px 24px">
+      <mj-column>
+        <mj-text font-family="Montserrat, Arial" font-size="16px" font-weight="800" color="#3F3F3F" padding="0">
+          Reminders
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#FFFFFF" padding="0 24px 16px 24px">
+      <mj-column width="210px" css-class="stack" padding="14px" border="1px solid #EFEFEF" border-radius="12px">
+        <mj-image padding="0" width="180px"
+          src="https://willowy-mousse-b35ef3.netlify.app/springSpraySpecial_Opt02-01.png"
+          alt="Spring Spray Special"
+        />
+      </mj-column>
+      <mj-column css-class="stack" padding="14px" border="1px solid #EFEFEF" border-radius="12px">
+        <mj-text font-family="Montserrat, Arial" font-size="14px" font-weight="800" color="#3F3F3F" padding="0 0 6px 0">
+          Spring Spray Special
+        </mj-text>
+        <mj-text font-family="Montserrat, Arial" font-size="13px" color="#3F3F3F" line-height="20px" padding="0 0 12px 0">
+          Share this promo with your customers and team. Keep momentum going all week.
+        </mj-text>
+        <mj-button background-color="#DF703D" color="#FFFFFF" border-radius="999px"
+          font-family="Montserrat, Arial" font-size="13px" font-weight="800" inner-padding="10px 16px" href="#">
+          Learn More
+        </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#FFFFFF" padding="0 24px 16px 24px">
+      <mj-column width="210px" css-class="stack" padding="14px" border="1px solid #EFEFEF" border-radius="12px">
+        <mj-image padding="0" width="180px"
+          src="https://willowy-mousse-b35ef3.netlify.app/chica_celular.png"
+          alt="Community & Events"
+        />
+      </mj-column>
+      <mj-column css-class="stack" padding="14px" border="1px solid #EFEFEF" border-radius="12px">
+        <mj-text font-family="Montserrat, Arial" font-size="14px" font-weight="800" color="#3F3F3F" padding="0 0 6px 0">
+          Community &amp; Events
+        </mj-text>
+        <mj-text font-family="Montserrat, Arial" font-size="13px" color="#3F3F3F" line-height="20px" padding="0 0 12px 0">
+          Keep your members engaged—share weekly updates and celebrate wins.
+        </mj-text>
+        <mj-button background-color="#DF703D" color="#FFFFFF" border-radius="999px"
+          font-family="Montserrat, Arial" font-size="13px" font-weight="800" inner-padding="10px 16px" href="#">
+          View Details
+        </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#FFFFFF" padding="0 24px 22px 24px">
+      <mj-column width="210px" css-class="stack" padding="14px" border="1px solid #EFEFEF" border-radius="12px">
+        <mj-image padding="0" width="180px"
+          src="https://willowy-mousse-b35ef3.netlify.app/computer.png"
+          alt="Business Tools"
+        />
+      </mj-column>
+      <mj-column css-class="stack" padding="14px" border="1px solid #EFEFEF" border-radius="12px">
+        <mj-text font-family="Montserrat, Arial" font-size="14px" font-weight="800" color="#3F3F3F" padding="0 0 6px 0">
+          Business Tools
+        </mj-text>
+        <mj-text font-family="Montserrat, Arial" font-size="13px" color="#3F3F3F" line-height="20px" padding="0 0 12px 0">
+          Make sure you’re using the latest resources and sharing them with your team.
+        </mj-text>
+        <mj-button background-color="#DF703D" color="#FFFFFF" border-radius="999px"
+          font-family="Montserrat, Arial" font-size="13px" font-weight="800" inner-padding="10px 16px" href="#">
+          Open Resources
+        </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <!-- LIVE TRAININGS -->
+    <mj-section background-color="#FFFFFF" padding="8px 24px 10px 24px">
+      <mj-column>
+        <mj-text font-family="Montserrat, Arial" font-size="16px" font-weight="800" color="#3F3F3F" padding="0 0 4px 0">
+          Live Trainings
+        </mj-text>
+        <mj-text font-family="Montserrat, Arial" font-size="13px" color="#6B6B6B" line-height="20px" padding="0">
+          Join us this week for motivation, training and inspiration.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#FFFFFF" padding="0 24px 24px 24px">
+      <mj-column background-color="#F7F7F7" border-radius="12px" padding="14px" css-class="stack">
+        <mj-text font-family="Montserrat, Arial" font-size="14px" font-weight="800" color="#3F3F3F" padding="0 0 10px 0">
+          Monday Night Training
+        </mj-text>
+
+        <mj-table width="100%">
+          <tr>
+            <td style="padding-right:10px;">
+              <img src="https://willowy-mousse-b35ef3.netlify.app/rory.png" width="56" style="border-radius:999px;display:block;" alt="Rory">
+            </td>
+            <td style="padding-right:10px;">
+              <img src="https://willowy-mousse-b35ef3.netlify.app/valeria_duran.png" width="56" style="border-radius:999px;display:block;" alt="Valeria">
+            </td>
+          </tr>
+        </mj-table>
+
+        <mj-text font-family="Montserrat, Arial" font-size="12px" color="#3F3F3F" line-height="18px" padding="10px 0 12px 0">
+          Tools from Velovita pros! Grow your business with practical weekly actions.
+        </mj-text>
+
+        <mj-button background-color="#DF703D" color="#FFFFFF" border-radius="999px"
+          font-family="Montserrat, Arial" font-size="13px" font-weight="800" inner-padding="10px 14px"
+          href="https://vvzoom.zoom.us/j/639089148#success">
+          Join Now
+        </mj-button>
+
+        <mj-text font-family="Montserrat, Arial" font-size="12px" color="#6B6B6B" line-height="18px" padding="10px 0 0 0">
+          8 PM ET • 6 PM CT • 5 PM PST
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="12px" padding="0" css-class="stack"></mj-column>
+
+      <mj-column background-color="#F7F7F7" border-radius="12px" padding="14px" css-class="stack">
+        <mj-text font-family="Montserrat, Arial" font-size="14px" font-weight="800" color="#3F3F3F" padding="0 0 10px 0">
+          New Member Orientation
+        </mj-text>
+
+        <mj-image padding="0 0 10px 0" width="56px"
+          src="https://willowy-mousse-b35ef3.netlify.app/blanca.png"
+          alt="Blanca"
+        />
+
+        <mj-text font-family="Montserrat, Arial" font-size="12px" color="#3F3F3F" line-height="18px" padding="0 0 12px 0">
+          Learn the basics, get aligned, and start strong with the right tools and mindset.
+        </mj-text>
+
+        <mj-button background-color="#DF703D" color="#FFFFFF" border-radius="999px"
+          font-family="Montserrat, Arial" font-size="13px" font-weight="800" inner-padding="10px 14px" href="#">
+          Get Details
+        </mj-button>
+
+        <mj-text font-family="Montserrat, Arial" font-size="12px" color="#6B6B6B" line-height="18px" padding="10px 0 0 0">
+          Weekly session • Check schedule
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- MOCKUP -->
+    <mj-section background-color="#FFFFFF" padding="0 24px 24px 24px">
+      <mj-column>
+        <mj-image padding="0" width="552px"
+          src="https://willowy-mousse-b35ef3.netlify.app/Macbook%20Laptop%20Mockup.png"
+          alt="Velovita on desktop"
+        />
+      </mj-column>
+    </mj-section>
+
+    <!-- FOOTER -->
+    <mj-section background-color="#3F3F3F" padding="16px 24px">
+      <mj-column>
+        <mj-image
+          src="https://willowy-mousse-b35ef3.netlify.app/vv-white-RGB.svg"
+          width="120px"
+          alt="Velovita"
+          padding="0 0 10px 0"
+        />
+        <mj-text font-family="Montserrat, Arial" font-size="12px" color="#FFFFFF" line-height="18px" padding="0" align="center">
+          © Velovita • You are receiving this email because you’re subscribed to updates.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
